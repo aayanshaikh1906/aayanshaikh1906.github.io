@@ -58,6 +58,12 @@ aayanshaikh1906.github.io/
 └── README.md
 ```
 
+## 🌐 Portfolio Preview
+
+![Aayan's Analytics Portfolio](Images/portfolio-preview.png)
+
+🔗 **Live Website:** https://aayanshaikh1906.github.io/
+
 ## 🚀 Deployment
 
 This portfolio is hosted using **GitHub Pages**.
