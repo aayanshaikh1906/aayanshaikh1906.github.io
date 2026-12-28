@@ -60,7 +60,11 @@ aayanshaikh1906.github.io/
 
 ## 🌐 Portfolio Preview
 
-![Aayan's Analytics Portfolio](Images/portfolio-preview.png)
+Explore my Data Analyst portfolio:
+
+![Portfolio Preview - Part 1](Images/portfolio-preview-1.png)
+
+![Portfolio Preview - Part 2](Images/portfolio-preview-2.png)
 
 🔗 **Live Website:** https://aayanshaikh1906.github.io/
 
